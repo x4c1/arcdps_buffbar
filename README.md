@@ -2,6 +2,7 @@
 
 <img width="365" alt="arcdps_buffbar" src="https://github.com/user-attachments/assets/a4a4e7ff-7850-43ef-8736-4bb738df3202" />
 <img width="400" alt="skillbars" src="https://github.com/user-attachments/assets/9b61845c-c814-48bb-84b6-7d1ff4c3b856" />
+<img width="400" alt="notifications" src="https://github.com/user-attachments/assets/3bf192e3-543b-453f-b77a-b346a471e352" />
 <br/><br/>
 
 `arcdps_buffbar` is an ArcDPS addon for Guild Wars 2 that provides customizable self-buff overlays.
@@ -15,6 +16,7 @@ The overlay can show:
 - visible remaining-duration timers
 - duration bars
 - source indicators (dots) for self vs ally-applied effects
+- separate notification management (does not require a buff bar)
 
 
 ### Installation
@@ -67,6 +69,7 @@ Pin scope controls where pins apply:
 - `Global`: same pins everywhere.
 - `Current profession`: separate pins per profession.
 - `Current elite specialization`: separate pins per elite specialization.
+- `Current character`: pins only for this character.
 
 Other options control icon size, spacing, opacity, bar orientation, timer text, duration bars, stack text, effect source indicators.
 
